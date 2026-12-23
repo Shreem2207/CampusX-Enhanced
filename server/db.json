@@ -1,0 +1,5726 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "CampusX Admin",
+      "username": "admin",
+      "usernameLower": "admin",
+      "email": "admin@chitkara.edu.in",
+      "password": "@admin123",
+      "role": "superAdmin",
+      "clubId": null
+    },
+    {
+      "id": 2,
+      "name": "Dhwani Club Admin",
+      "username": "dhwani",
+      "usernameLower": "dhwani",
+      "email": "dhwani@chitkara.edu.in",
+      "password": "dhwani123",
+      "role": "clubAdmin",
+      "clubId": 4
+    },
+    {
+      "id": 3,
+      "name": "Custody Club Admin",
+      "username": "custody",
+      "usernameLower": "custody",
+      "email": "custody@chitkara.edu.in",
+      "password": "custody123",
+      "role": "clubAdmin",
+      "clubId": 9
+    },
+    {
+      "id": 4,
+      "name": "Bhangra Club Admin",
+      "username": "bhangra",
+      "usernameLower": "bhangra",
+      "email": "bhangra@chitkara.edu.in",
+      "password": "bhangra123",
+      "role": "clubAdmin",
+      "clubId": 1
+    },
+    {
+      "id": 5,
+      "name": "Aarav Mehta",
+      "username": "Aarav",
+      "usernameLower": "aarav",
+      "email": "aarav@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 6,
+      "name": "Simran Kaur",
+      "username": "Simran",
+      "usernameLower": "simran",
+      "email": "simran@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 7,
+      "name": "Kabir Sethi",
+      "username": "Kabir",
+      "usernameLower": "kabir",
+      "email": "kabir@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 8,
+      "name": "Meera Nair",
+      "username": "Meera",
+      "usernameLower": "meera",
+      "email": "meera@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 9,
+      "name": "Rohan Verma",
+      "username": "Rohan",
+      "usernameLower": "rohan",
+      "email": "rohan@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 10,
+      "name": "Ishita Gupta",
+      "username": "Ishita",
+      "usernameLower": "ishita",
+      "email": "ishita@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 11,
+      "name": "Harleen Gill",
+      "username": "Harleen",
+      "usernameLower": "harleen",
+      "email": "harleen@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 12,
+      "name": "Vansh Malhotra",
+      "username": "Vansh",
+      "usernameLower": "vansh",
+      "email": "vansh@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 13,
+      "name": "Ananya Sharma",
+      "username": "Ananya",
+      "usernameLower": "ananya",
+      "email": "ananya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 14,
+      "name": "Dev Bansal",
+      "username": "Dev",
+      "usernameLower": "dev",
+      "email": "dev@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 15,
+      "name": "Tanya Arora",
+      "username": "Tanya",
+      "usernameLower": "tanya",
+      "email": "tanya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 16,
+      "name": "Yash Kapoor",
+      "username": "Yash",
+      "usernameLower": "yash",
+      "email": "yash@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 17,
+      "name": "Naman Joshi",
+      "username": "Naman",
+      "usernameLower": "naman",
+      "email": "naman@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 18,
+      "name": "Riya Chopra",
+      "username": "Riya",
+      "usernameLower": "riya",
+      "email": "riya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 19,
+      "name": "Arjun Bedi",
+      "username": "Arjun",
+      "usernameLower": "arjun",
+      "email": "arjun@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 20,
+      "name": "Kritika Sood",
+      "username": "Kritika",
+      "usernameLower": "kritika",
+      "email": "kritika@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 21,
+      "name": "Pranav Sinha",
+      "username": "Pranav",
+      "usernameLower": "pranav",
+      "email": "pranav@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 22,
+      "name": "Jasleen Dhillon",
+      "username": "Jasleen",
+      "usernameLower": "jasleen",
+      "email": "jasleen@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 23,
+      "name": "Mohit Tiwari",
+      "username": "Mohit",
+      "usernameLower": "mohit",
+      "email": "mohit@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 24,
+      "name": "Sneha Rawat",
+      "username": "Sneha",
+      "usernameLower": "sneha",
+      "email": "sneha@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 25,
+      "name": "Karan Anand",
+      "username": "Karan",
+      "usernameLower": "karan",
+      "email": "karan@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 26,
+      "name": "Diya Khanna",
+      "username": "Diya",
+      "usernameLower": "diya",
+      "email": "diya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 27,
+      "name": "Lakshay Garg",
+      "username": "Lakshay",
+      "usernameLower": "lakshay",
+      "email": "lakshay@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 28,
+      "name": "Navya Saini",
+      "username": "Navya",
+      "usernameLower": "navya",
+      "email": "navya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 29,
+      "name": "Aditya Pillai",
+      "username": "Aditya",
+      "usernameLower": "aditya",
+      "email": "aditya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 30,
+      "name": "Palak Jain",
+      "username": "Palak",
+      "usernameLower": "palak",
+      "email": "palak@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 31,
+      "name": "Manav Grover",
+      "username": "Manav",
+      "usernameLower": "manav",
+      "email": "manav@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 32,
+      "name": "Tanvi Bhatia",
+      "username": "Tanvi",
+      "usernameLower": "tanvi",
+      "email": "tanvi@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 33,
+      "name": "Samar Walia",
+      "username": "Samar",
+      "usernameLower": "samar",
+      "email": "samar@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "id": 34,
+      "name": "Zoya Khan",
+      "username": "Zoya",
+      "usernameLower": "zoya",
+      "email": "zoya@chitkara.edu.in",
+      "password": "student123",
+      "role": "student",
+      "clubId": null
+    },
+    {
+      "name": "payal",
+      "username": "payal3843",
+      "usernameLower": "payal3843",
+      "email": "payal3843.beai25@chitkara.edu.in",
+      "password": "payal@",
+      "role": "student",
+      "clubId": null,
+      "id": 35
+    }
+  ],
+  "clubs": [
+    {
+      "id": 1,
+      "name": "The Bhangra Regiment",
+      "category": "DANCE",
+      "badge": "C2S2",
+      "description": "Punjab's own high-energy Bhangra crew, representing Chitkara at inter-university fests and competitions.",
+      "tags": [
+        "bhangra",
+        "dance",
+        "punjabi",
+        "folk"
+      ],
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 56
+    },
+    {
+      "id": 2,
+      "name": "The Lethal Giddha Squad",
+      "category": "DANCE",
+      "badge": "C2S2",
+      "description": "The Giddha crew — celebrating Punjabi folk dance with rhythm, colour and boliyan at every cultural night.",
+      "tags": [
+        "giddha",
+        "dance",
+        "punjabi",
+        "folk"
+      ],
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 44
+    },
+    {
+      "id": 3,
+      "name": "Chitkara Toastmasters Club",
+      "category": "SKILLS",
+      "badge": "TOASTMASTERS",
+      "description": "Builds public speaking, leadership and networking skills through structured, judged practice sessions.",
+      "tags": [
+        "public speaking",
+        "communication",
+        "leadership",
+        "networking"
+      ],
+      "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 75
+    },
+    {
+      "id": 4,
+      "name": "Club Dhwani",
+      "category": "MUSIC",
+      "badge": "C2S2",
+      "description": "The singing club of Chitkara University — solo and group vocal acts at every fest, from riyaaz sessions to Sur Sangam.",
+      "tags": [
+        "singing",
+        "music",
+        "vocals"
+      ],
+      "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 64
+    },
+    {
+      "id": 5,
+      "name": "Club Reflection",
+      "category": "ART",
+      "badge": "C2S2",
+      "description": "Turns campus corners into canvases — painting, décor and installations that reimagine every wall on campus.",
+      "tags": [
+        "art",
+        "painting",
+        "decoration",
+        "craft"
+      ],
+      "image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 40
+    },
+    {
+      "id": 6,
+      "name": "Club Natraj & Natti",
+      "category": "DANCE",
+      "badge": "C2S2",
+      "description": "Keeps classical Indian dance and Himachali folk forms alive on campus through regular practice and showcases.",
+      "tags": [
+        "classical",
+        "himachali",
+        "dance",
+        "folk"
+      ],
+      "image": "https://images.unsplash.com/photo-1547153760-18fc86324498?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 48
+    },
+    {
+      "id": 7,
+      "name": "Club Panache",
+      "category": "FASHION",
+      "badge": "C2S2",
+      "description": "The fashion and modelling club — styling, choreography and the ramp walk at every major campus fest.",
+      "tags": [
+        "fashion",
+        "modelling",
+        "styling",
+        "ramp walk"
+      ],
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 46
+    },
+    {
+      "id": 8,
+      "name": "Club Tasveer",
+      "category": "PHOTOGRAPHY",
+      "badge": "C2S2",
+      "description": "The photography club — camera walks, photo essays and event coverage across every fest on campus.",
+      "tags": [
+        "photography",
+        "camera",
+        "editing"
+      ],
+      "image": "https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 42
+    },
+    {
+      "id": 9,
+      "name": "Custody Club — Rhythmic Soul",
+      "category": "DANCE",
+      "badge": "C2S2",
+      "description": "Chitkara's selected troupe of non-classical dancers — hip-hop, western, freestyle and break dancing, known for lighting up every major campus event.",
+      "tags": [
+        "dance",
+        "hiphop",
+        "western",
+        "contemporary"
+      ],
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 70
+    },
+    {
+      "id": 10,
+      "name": "Club Literayllis",
+      "category": "LITERARY",
+      "badge": "C2S2",
+      "description": "For writers and debaters — essay circles, quiz leagues and parliamentary debate rounds.",
+      "tags": [
+        "writing",
+        "debate",
+        "quiz",
+        "reading"
+      ],
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 38
+    },
+    {
+      "id": 11,
+      "name": "Bits 'n' Bytes — Computer Society",
+      "category": "TECH",
+      "badge": "TECHNICAL",
+      "description": "Chitkara's computer society — coding meets, tech talks and sessions for beginners through advanced coders.",
+      "tags": [
+        "coding",
+        "tech",
+        "programming",
+        "computers"
+      ],
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 88
+    },
+    {
+      "id": 12,
+      "name": "Club Natsamrat",
+      "category": "DRAMA",
+      "badge": "C2S2",
+      "description": "The university's theatre club — stage plays and street theatre, performing at fests like Rangrezz.",
+      "tags": [
+        "acting",
+        "drama",
+        "theatre",
+        "public speaking"
+      ],
+      "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 32
+    },
+    {
+      "id": 13,
+      "name": "CodeCrafters — Web Dev Society",
+      "category": "TECH",
+      "badge": "TECHNICAL",
+      "description": "Builds real projects together — web dev sprints, hackathons and open-source contribution drives.",
+      "tags": [
+        "coding",
+        "webdev",
+        "tech",
+        "hackathon"
+      ],
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 60
+    },
+    {
+      "id": 14,
+      "name": "Robotics & Innovation Club",
+      "category": "TECH",
+      "badge": "TECHNICAL",
+      "description": "Designs and builds robots for inter-college competitions — electronics, automation and rapid prototyping.",
+      "tags": [
+        "robotics",
+        "tech",
+        "electronics",
+        "innovation"
+      ],
+      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&q=80",
+      "status": "Approved",
+      "baseMembers": 35
+    },
+    {
+      "id": 15,
+      "badge": "CAMPUSX",
+      "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700&q=80",
+      "baseMembers": 0,
+      "submittedAt": "2026-12-12T04:47:16.981Z",
+      "name": "Chess Circle",
+      "category": "Other",
+      "description": "A weekly chess club for beginners and tournament players. We plan blitz nights and an inter-department chess league.",
+      "tags": [
+        "chess",
+        "strategy",
+        "games"
+      ],
+      "status": "Pending",
+      "founder": "Ishita Gupta",
+      "founderEmail": "ishita@chitkara.edu.in",
+      "contact": "9876500011",
+      "ownerUsername": "ishita"
+    },
+    {
+      "id": 16,
+      "badge": "CAMPUSX",
+      "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700&q=80",
+      "baseMembers": 0,
+      "submittedAt": "2026-12-11T04:47:16.981Z",
+      "name": "Startup Cell",
+      "category": "Tech",
+      "description": "Students who want to build startups together. Pitch practice, mentor talks and a demo day at the end of the semester.",
+      "tags": [
+        "startup",
+        "business",
+        "pitching"
+      ],
+      "status": "Under Process",
+      "founder": "Vansh Malhotra",
+      "founderEmail": "vansh@chitkara.edu.in",
+      "contact": "9876500022",
+      "ownerUsername": "vansh"
+    },
+    {
+      "id": 17,
+      "badge": "CAMPUSX",
+      "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700&q=80",
+      "baseMembers": 0,
+      "submittedAt": "2026-12-10T04:47:16.981Z",
+      "name": "Gaming Guild",
+      "category": "Other",
+      "description": "Casual and competitive gaming nights for the campus. Valorant, FIFA and board game tournaments.",
+      "tags": [
+        "gaming",
+        "esports"
+      ],
+      "status": "Rejected",
+      "founder": "Tanya Arora",
+      "founderEmail": "tanya@chitkara.edu.in",
+      "contact": "9876500033",
+      "ownerUsername": "tanya"
+    }
+  ],
+  "events": [
+    {
+      "clubId": 2,
+      "title": "Giddha Fest Prelims",
+      "description": "Prelim rounds for this year's Giddha Fest — solo and group entries welcome. Top performers move on to the main fest showcase.",
+      "tag": "DANCE PRELIMS",
+      "date": "2026-12-17",
+      "time": "10:00",
+      "location": "OAT Lawns",
+      "seats": 40,
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900&q=80",
+      "organizer": "Harleen Gill (Event Lead)",
+      "chiefGuest": "Dr. Gurpreet Sandhu, Dean Student Welfare",
+      "id": 1
+    },
+    {
+      "clubId": 4,
+      "title": "Sur Sangam Unplugged Jamming",
+      "description": "An informal, acoustic jamming session — bring your own instrument or just show up to sing along. No stage pressure, just music.",
+      "tag": "JAMMING",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "location": "Amphitheatre",
+      "seats": 25,
+      "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900&q=80",
+      "organizer": "Kabir Sethi (Event Lead)",
+      "chiefGuest": "Prof. Ritu Bansal, Faculty Coordinator",
+      "id": 2
+    },
+    {
+      "clubId": 1,
+      "title": "Bhangra Battle Showcase",
+      "description": "The Bhangra Regiment's flagship showcase — crews from across departments battle it out on stage. Judged by senior alumni performers.",
+      "tag": "DANCE BATTLE",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "location": "Main Auditorium",
+      "seats": 60,
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=900&q=80",
+      "organizer": "Manveer Dhillon (Event Lead)",
+      "chiefGuest": "Mr. Amrit Pal, Alumni Performer",
+      "id": 3
+    },
+    {
+      "clubId": 5,
+      "title": "Canvas on Campus",
+      "description": "An open-air art walk — murals, installations and live painting across the academic block corridors.",
+      "tag": "EXHIBITION",
+      "date": "2026-12-26",
+      "time": "11:00",
+      "location": "Academic Block Corridor",
+      "seats": 30,
+      "image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=900&q=80",
+      "organizer": "Tanya Kapoor (Event Lead)",
+      "chiefGuest": "Ms. Meera Joshi, Visiting Artist",
+      "id": 4
+    },
+    {
+      "clubId": 7,
+      "title": "Runway Rewind",
+      "description": "Club Panache's themed ramp walk — styling, choreography and a finale walk open to all departments.",
+      "tag": "RAMP WALK",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "location": "OAT Stage",
+      "seats": 20,
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&q=80",
+      "organizer": "Ishita Chawla (Event Lead)",
+      "chiefGuest": "Ms. Sonal Khanna, Fashion Designer",
+      "id": 5
+    },
+    {
+      "clubId": 11,
+      "title": "Byte-Sized Hackathon",
+      "description": "A 12-hour build sprint for beginners and advanced coders alike — form a team or join one on the spot.",
+      "tag": "HACKATHON",
+      "date": "2027-01-03",
+      "time": "09:00",
+      "location": "CS Lab Block",
+      "seats": 50,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80",
+      "organizer": "Ankit Verma (Event Lead)",
+      "chiefGuest": "Mr. Varun Gupta, Industry Mentor",
+      "id": 6
+    },
+    {
+      "clubId": 9,
+      "title": "DJ Night: Beats of Chitkara",
+      "description": "An open-air DJ night with live mixing, a dance floor and a surprise guest set. Entry only for registered students.",
+      "tag": "DJ NIGHT",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "location": "Main Ground",
+      "seats": 60,
+      "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 7
+    },
+    {
+      "clubId": 3,
+      "title": "Public Speaking Workshop",
+      "description": "Learn how to open a speech, control stage fear and use your voice. Includes a short table-topics round.",
+      "tag": "WORKSHOP",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "location": "Seminar Hall 2",
+      "seats": 35,
+      "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 8
+    },
+    {
+      "clubId": 4,
+      "title": "Open Mic Evening",
+      "description": "Sing, play or just listen. Guest artists perform in the second half.",
+      "tag": "OPEN MIC",
+      "date": "2026-12-24",
+      "time": "17:30",
+      "location": "Amphitheatre",
+      "seats": 45,
+      "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 9
+    },
+    {
+      "clubId": 9,
+      "title": "Freshers' Dance Face-off",
+      "description": "First year students battle in solo and crew rounds. Judged by senior dancers.",
+      "tag": "DANCE BATTLE",
+      "date": "2026-12-10",
+      "time": "16:00",
+      "location": "Main Auditorium",
+      "seats": 40,
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 10
+    },
+    {
+      "clubId": 4,
+      "title": "Monsoon Melodies",
+      "description": "An evening of rain songs, acoustic covers and open jamming.",
+      "tag": "JAMMING",
+      "date": "2026-12-08",
+      "time": "17:00",
+      "location": "Amphitheatre",
+      "seats": 30,
+      "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 11
+    },
+    {
+      "clubId": 8,
+      "title": "Photowalk: Golden Hour",
+      "description": "A guided photowalk at sunset. Phone cameras are welcome.",
+      "tag": "PHOTOWALK",
+      "date": "2026-12-05",
+      "time": "17:15",
+      "location": "Campus Gate to Lake View",
+      "seats": 25,
+      "image": "https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 12
+    },
+    {
+      "clubId": 10,
+      "title": "Poetry Slam Night",
+      "description": "Spoken word, shayari and open-floor poetry.",
+      "tag": "LITERARY",
+      "date": "2026-11-29",
+      "time": "18:00",
+      "location": "Seminar Hall 1",
+      "seats": 30,
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 13
+    },
+    {
+      "clubId": 12,
+      "title": "Street Play: Awaaz",
+      "description": "A nukkad natak about student life, followed by a talk with the cast.",
+      "tag": "THEATRE",
+      "date": "2026-11-22",
+      "time": "12:00",
+      "location": "OAT Lawns",
+      "seats": 50,
+      "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 14
+    },
+    {
+      "clubId": 13,
+      "title": "Web Dev Bootcamp",
+      "description": "A one day hands-on bootcamp: HTML, CSS and a first React app.",
+      "tag": "WORKSHOP",
+      "date": "2026-11-14",
+      "time": "10:00",
+      "location": "Computer Lab 3",
+      "seats": 30,
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900&q=80",
+      "organizer": "Event Team",
+      "chiefGuest": "To be announced",
+      "id": 15
+    }
+  ],
+  "registrations": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-334",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 2,
+      "eventId": 1,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-33B",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 3,
+      "eventId": 1,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-33I",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 4,
+      "eventId": 1,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-33P",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 5,
+      "eventId": 1,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-33W",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 6,
+      "eventId": 1,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-343",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 7,
+      "eventId": 1,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-34A",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 8,
+      "eventId": 1,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-34H",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 9,
+      "eventId": 1,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-34O",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 10,
+      "eventId": 1,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-34V",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 11,
+      "eventId": 1,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-352",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 12,
+      "eventId": 1,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-359",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 13,
+      "eventId": 1,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-35G",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 14,
+      "eventId": 1,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-35N",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 15,
+      "eventId": 1,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-35U",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 16,
+      "eventId": 1,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-361",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 17,
+      "eventId": 1,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-368",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 18,
+      "eventId": 1,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-36F",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 19,
+      "eventId": 1,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-36M",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 20,
+      "eventId": 1,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-36T",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 21,
+      "eventId": 1,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-370",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 22,
+      "eventId": 1,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-377",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 23,
+      "eventId": 1,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-37E",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 24,
+      "eventId": 1,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-37L",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 25,
+      "eventId": 1,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-37S",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 26,
+      "eventId": 1,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-37Z",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 27,
+      "eventId": 1,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-386",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 28,
+      "eventId": 1,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-38D",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 29,
+      "eventId": 2,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-38K",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 30,
+      "eventId": 2,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-38R",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 31,
+      "eventId": 2,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-38Y",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 32,
+      "eventId": 2,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-395",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 33,
+      "eventId": 2,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-39C",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 34,
+      "eventId": 2,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-39J",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 35,
+      "eventId": 2,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-39Q",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 36,
+      "eventId": 2,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-39X",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 37,
+      "eventId": 2,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-3A4",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 38,
+      "eventId": 2,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-3AB",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 39,
+      "eventId": 2,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-3AI",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 40,
+      "eventId": 2,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-3AP",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 41,
+      "eventId": 2,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-3AW",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 42,
+      "eventId": 2,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-3B3",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 43,
+      "eventId": 2,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-3BA",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 44,
+      "eventId": 2,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-3BH",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 45,
+      "eventId": 2,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-3BO",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 46,
+      "eventId": 2,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-3BV",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 47,
+      "eventId": 2,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-3C2",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 48,
+      "eventId": 2,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-3C9",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 49,
+      "eventId": 2,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-3CG",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 50,
+      "eventId": 2,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-3CN",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 51,
+      "eventId": 2,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-3CU",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 52,
+      "eventId": 2,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-3D1",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 53,
+      "eventId": 2,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-3D8",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 54,
+      "eventId": 3,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-3DF",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 55,
+      "eventId": 3,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-3DM",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 56,
+      "eventId": 3,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-3DT",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 57,
+      "eventId": 3,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-3E0",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 58,
+      "eventId": 3,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-3E7",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 59,
+      "eventId": 3,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-3EE",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 60,
+      "eventId": 3,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-3EL",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 61,
+      "eventId": 3,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-3ES",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 62,
+      "eventId": 3,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-3EZ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 63,
+      "eventId": 3,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-3F6",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 64,
+      "eventId": 3,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-3FD",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 65,
+      "eventId": 3,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-3FK",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 66,
+      "eventId": 3,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-3FR",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 67,
+      "eventId": 3,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-3FY",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 68,
+      "eventId": 3,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-3G5",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 69,
+      "eventId": 3,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-3GC",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 70,
+      "eventId": 3,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-3GJ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 71,
+      "eventId": 3,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-3GQ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 72,
+      "eventId": 3,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-3GX",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 73,
+      "eventId": 3,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-3H4",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 74,
+      "eventId": 3,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-3HB",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 75,
+      "eventId": 3,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-3HI",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 76,
+      "eventId": 3,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-3HP",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 77,
+      "eventId": 3,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-3HW",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 78,
+      "eventId": 3,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-3I3",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 79,
+      "eventId": 3,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-3IA",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 80,
+      "eventId": 3,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-3IH",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 81,
+      "eventId": 3,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-3IO",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 82,
+      "eventId": 3,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-3IV",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 83,
+      "eventId": 4,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-3J2",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 84,
+      "eventId": 4,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-3J9",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 85,
+      "eventId": 4,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-3JG",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 86,
+      "eventId": 4,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-3JN",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 87,
+      "eventId": 4,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-3JU",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 88,
+      "eventId": 4,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-3K1",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 89,
+      "eventId": 4,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-3K8",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 90,
+      "eventId": 4,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-3KF",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 91,
+      "eventId": 4,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-3KM",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 92,
+      "eventId": 4,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-3KT",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 93,
+      "eventId": 4,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-3L0",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 94,
+      "eventId": 4,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-3L7",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 95,
+      "eventId": 5,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-3LE",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 96,
+      "eventId": 5,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-3LL",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 97,
+      "eventId": 5,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-3LS",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 98,
+      "eventId": 5,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-3LZ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 99,
+      "eventId": 5,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-3M6",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 100,
+      "eventId": 5,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-3MD",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 101,
+      "eventId": 5,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-3MK",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 102,
+      "eventId": 5,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-3MR",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 103,
+      "eventId": 5,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-3MY",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 104,
+      "eventId": 5,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-3N5",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 105,
+      "eventId": 5,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-3NC",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 106,
+      "eventId": 5,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-3NJ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 107,
+      "eventId": 5,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-3NQ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 108,
+      "eventId": 5,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-3NX",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 109,
+      "eventId": 5,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-3O4",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 110,
+      "eventId": 5,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-3OB",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 111,
+      "eventId": 5,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-3OI",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 112,
+      "eventId": 5,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-3OP",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 113,
+      "eventId": 6,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-3OW",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 114,
+      "eventId": 6,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-3P3",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 115,
+      "eventId": 6,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-3PA",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 116,
+      "eventId": 6,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-3PH",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 117,
+      "eventId": 6,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-3PO",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 118,
+      "eventId": 6,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-3PV",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 119,
+      "eventId": 6,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-3Q2",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 120,
+      "eventId": 6,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-3Q9",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 121,
+      "eventId": 6,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-3QG",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 122,
+      "eventId": 6,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-3QN",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 123,
+      "eventId": 6,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-3QU",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 124,
+      "eventId": 6,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-3R1",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 125,
+      "eventId": 6,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-3R8",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 126,
+      "eventId": 6,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-3RF",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 127,
+      "eventId": 6,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-3RM",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 128,
+      "eventId": 6,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-3RT",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 129,
+      "eventId": 6,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-3S0",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 130,
+      "eventId": 6,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-3S7",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 131,
+      "eventId": 6,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-3SE",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 132,
+      "eventId": 6,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-3SL",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 133,
+      "eventId": 6,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-3SS",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 134,
+      "eventId": 6,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-3SZ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 135,
+      "eventId": 6,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-3T6",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 136,
+      "eventId": 6,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-3TD",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 137,
+      "eventId": 6,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-3TK",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 138,
+      "eventId": 6,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-3TR",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 139,
+      "eventId": 6,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-3TY",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 140,
+      "eventId": 6,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-3U5",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 141,
+      "eventId": 6,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-3UC",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 142,
+      "eventId": 7,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-3UJ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 143,
+      "eventId": 7,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-3UQ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 144,
+      "eventId": 7,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-3UX",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 145,
+      "eventId": 7,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-3V4",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 146,
+      "eventId": 7,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-3VB",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 147,
+      "eventId": 7,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-3VI",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 148,
+      "eventId": 7,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-3VP",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 149,
+      "eventId": 7,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-3VW",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 150,
+      "eventId": 7,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-3W3",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 151,
+      "eventId": 7,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-3WA",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 152,
+      "eventId": 7,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-3WH",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 153,
+      "eventId": 7,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-3WO",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 154,
+      "eventId": 7,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-3WV",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 155,
+      "eventId": 7,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-3X2",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 156,
+      "eventId": 7,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-3X9",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 157,
+      "eventId": 7,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-3XG",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 158,
+      "eventId": 7,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-3XN",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 159,
+      "eventId": 7,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-3XU",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 160,
+      "eventId": 7,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-3Y1",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 161,
+      "eventId": 7,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-3Y8",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 162,
+      "eventId": 7,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-3YF",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 163,
+      "eventId": 7,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-3YM",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 164,
+      "eventId": 7,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-3YT",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 165,
+      "eventId": 7,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-3Z0",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 166,
+      "eventId": 7,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-3Z7",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 167,
+      "eventId": 7,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-3ZE",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 168,
+      "eventId": 7,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-3ZL",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 169,
+      "eventId": 7,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-3ZS",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 170,
+      "eventId": 7,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-3ZZ",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 171,
+      "eventId": 8,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-406",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 172,
+      "eventId": 8,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-40D",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 173,
+      "eventId": 8,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-40K",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 174,
+      "eventId": 8,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-40R",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 175,
+      "eventId": 8,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-40Y",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 176,
+      "eventId": 8,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-415",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 177,
+      "eventId": 8,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-41C",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 178,
+      "eventId": 8,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-41J",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 179,
+      "eventId": 8,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-41Q",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 180,
+      "eventId": 8,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-41X",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 181,
+      "eventId": 8,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-424",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 182,
+      "eventId": 8,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-42B",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 183,
+      "eventId": 8,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-42I",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 184,
+      "eventId": 8,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-42P",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 185,
+      "eventId": 8,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-42W",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 186,
+      "eventId": 8,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-433",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 187,
+      "eventId": 8,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-43A",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 188,
+      "eventId": 8,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-43H",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 189,
+      "eventId": 9,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-43O",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 190,
+      "eventId": 9,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-43V",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 191,
+      "eventId": 9,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-442",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 192,
+      "eventId": 9,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-449",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 193,
+      "eventId": 9,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-44G",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 194,
+      "eventId": 9,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-44N",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 195,
+      "eventId": 9,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-44U",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 196,
+      "eventId": 9,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-451",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 197,
+      "eventId": 9,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-458",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 198,
+      "eventId": 9,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-45F",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 199,
+      "eventId": 9,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-45M",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 200,
+      "eventId": 9,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-45T",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 201,
+      "eventId": 9,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-460",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 202,
+      "eventId": 9,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-467",
+      "registeredAt": "2026-12-09T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 203,
+      "eventId": 10,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-46E",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 204,
+      "eventId": 10,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-46L",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 205,
+      "eventId": 10,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-46S",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 206,
+      "eventId": 10,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-46Z",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 207,
+      "eventId": 10,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-476",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 208,
+      "eventId": 10,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-47D",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 209,
+      "eventId": 10,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-47K",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 210,
+      "eventId": 10,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-47R",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 211,
+      "eventId": 10,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-47Y",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 212,
+      "eventId": 10,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-485",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 213,
+      "eventId": 10,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-48C",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 214,
+      "eventId": 10,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-48J",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 215,
+      "eventId": 10,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-48Q",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 216,
+      "eventId": 10,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-48X",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 217,
+      "eventId": 10,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-494",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 218,
+      "eventId": 10,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-49B",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 219,
+      "eventId": 10,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-49I",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 220,
+      "eventId": 10,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-49P",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 221,
+      "eventId": 10,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-49W",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 222,
+      "eventId": 10,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-4A3",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 223,
+      "eventId": 10,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-4AA",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 224,
+      "eventId": 10,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-4AH",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 225,
+      "eventId": 10,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-4AO",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 226,
+      "eventId": 10,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-4AV",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 227,
+      "eventId": 10,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-4B2",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 228,
+      "eventId": 10,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-4B9",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 229,
+      "eventId": 10,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-4BG",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 230,
+      "eventId": 10,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-4BN",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 231,
+      "eventId": 10,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-4BU",
+      "registeredAt": "2026-12-05T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 232,
+      "eventId": 11,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-4C1",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 233,
+      "eventId": 11,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-4C8",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 234,
+      "eventId": 11,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-4CF",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 235,
+      "eventId": 11,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-4CM",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 236,
+      "eventId": 11,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-4CT",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 237,
+      "eventId": 11,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-4D0",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 238,
+      "eventId": 11,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-4D7",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 239,
+      "eventId": 11,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-4DE",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 240,
+      "eventId": 11,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-4DL",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 241,
+      "eventId": 11,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-4DS",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 242,
+      "eventId": 11,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-4DZ",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 243,
+      "eventId": 11,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-4E6",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 244,
+      "eventId": 11,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-4ED",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 245,
+      "eventId": 11,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-4EK",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 246,
+      "eventId": 11,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-4ER",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 247,
+      "eventId": 11,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-4EY",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 248,
+      "eventId": 11,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-4F5",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 249,
+      "eventId": 11,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-4FC",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 250,
+      "eventId": 11,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-4FJ",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 251,
+      "eventId": 11,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-4FQ",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 252,
+      "eventId": 11,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-4FX",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 253,
+      "eventId": 11,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-4G4",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 254,
+      "eventId": 11,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-4GB",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 255,
+      "eventId": 11,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-4GI",
+      "registeredAt": "2026-12-03T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 256,
+      "eventId": 12,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-4GP",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 257,
+      "eventId": 12,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-4GW",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 258,
+      "eventId": 12,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-4H3",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 259,
+      "eventId": 12,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-4HA",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 260,
+      "eventId": 12,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-4HH",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 261,
+      "eventId": 12,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-4HO",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 262,
+      "eventId": 12,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-4HV",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 263,
+      "eventId": 12,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-4I2",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 264,
+      "eventId": 12,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-4I9",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 265,
+      "eventId": 12,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-4IG",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 266,
+      "eventId": 12,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-4IN",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 267,
+      "eventId": 12,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-4IU",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 268,
+      "eventId": 12,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-4J1",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 269,
+      "eventId": 12,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-4J8",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 270,
+      "eventId": 12,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-4JF",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 271,
+      "eventId": 12,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-4JM",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 272,
+      "eventId": 12,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-4JT",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 273,
+      "eventId": 12,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-4K0",
+      "registeredAt": "2026-11-30T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 274,
+      "eventId": 13,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-4K7",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 275,
+      "eventId": 13,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-4KE",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 276,
+      "eventId": 13,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-4KL",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 277,
+      "eventId": 13,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-4KS",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 278,
+      "eventId": 13,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-4KZ",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 279,
+      "eventId": 13,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-4L6",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 280,
+      "eventId": 13,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-4LD",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 281,
+      "eventId": 13,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-4LK",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 282,
+      "eventId": 13,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-4LR",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 283,
+      "eventId": 13,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-4LY",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 284,
+      "eventId": 13,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-4M5",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 285,
+      "eventId": 13,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-4MC",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 286,
+      "eventId": 13,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-4MJ",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 287,
+      "eventId": 13,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-4MQ",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 288,
+      "eventId": 13,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-4MX",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 289,
+      "eventId": 13,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-4N4",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": false
+    },
+    {
+      "id": 290,
+      "eventId": 13,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-4NB",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 291,
+      "eventId": 13,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-4NI",
+      "registeredAt": "2026-11-24T04:47:16.982Z",
+      "attended": true
+    },
+    {
+      "id": 292,
+      "eventId": 13,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-4NP",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 293,
+      "eventId": 13,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-4NW",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 294,
+      "eventId": 13,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-4O3",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 295,
+      "eventId": 13,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-4OA",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 296,
+      "eventId": 13,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-4OH",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 297,
+      "eventId": 13,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-4OO",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 298,
+      "eventId": 13,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-4OV",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 299,
+      "eventId": 13,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-4P2",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 300,
+      "eventId": 13,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-4P9",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 301,
+      "eventId": 14,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-4PG",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 302,
+      "eventId": 14,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-4PN",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 303,
+      "eventId": 14,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "email": "vansh@chitkara.edu.in",
+      "ticketId": "CX-4PU",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 304,
+      "eventId": 14,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "email": "ananya@chitkara.edu.in",
+      "ticketId": "CX-4Q1",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 305,
+      "eventId": 14,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "email": "dev@chitkara.edu.in",
+      "ticketId": "CX-4Q8",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 306,
+      "eventId": 14,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "email": "tanya@chitkara.edu.in",
+      "ticketId": "CX-4QF",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 307,
+      "eventId": 14,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "email": "yash@chitkara.edu.in",
+      "ticketId": "CX-4QM",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 308,
+      "eventId": 14,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-4QT",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 309,
+      "eventId": 14,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-4R0",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 310,
+      "eventId": 14,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-4R7",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 311,
+      "eventId": 14,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-4RE",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 312,
+      "eventId": 14,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-4RL",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 313,
+      "eventId": 14,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-4RS",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 314,
+      "eventId": 14,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-4RZ",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 315,
+      "eventId": 14,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-4S6",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 316,
+      "eventId": 14,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-4SD",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 317,
+      "eventId": 14,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-4SK",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 318,
+      "eventId": 14,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-4SR",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 319,
+      "eventId": 14,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-4SY",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 320,
+      "eventId": 14,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-4T5",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 321,
+      "eventId": 14,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-4TC",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 322,
+      "eventId": 14,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-4TJ",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 323,
+      "eventId": 14,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-4TQ",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 324,
+      "eventId": 14,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-4TX",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 325,
+      "eventId": 14,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-4U4",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 326,
+      "eventId": 14,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-4UB",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 327,
+      "eventId": 14,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-4UI",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 328,
+      "eventId": 14,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-4UP",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 329,
+      "eventId": 14,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-4UW",
+      "registeredAt": "2026-11-17T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 330,
+      "eventId": 15,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "email": "naman@chitkara.edu.in",
+      "ticketId": "CX-4V3",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 331,
+      "eventId": 15,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "email": "riya@chitkara.edu.in",
+      "ticketId": "CX-4VA",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 332,
+      "eventId": 15,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "email": "arjun@chitkara.edu.in",
+      "ticketId": "CX-4VH",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 333,
+      "eventId": 15,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "email": "kritika@chitkara.edu.in",
+      "ticketId": "CX-4VO",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 334,
+      "eventId": 15,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "email": "pranav@chitkara.edu.in",
+      "ticketId": "CX-4VV",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 335,
+      "eventId": 15,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "email": "jasleen@chitkara.edu.in",
+      "ticketId": "CX-4W2",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 336,
+      "eventId": 15,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "email": "mohit@chitkara.edu.in",
+      "ticketId": "CX-4W9",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 337,
+      "eventId": 15,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "email": "sneha@chitkara.edu.in",
+      "ticketId": "CX-4WG",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 338,
+      "eventId": 15,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "email": "karan@chitkara.edu.in",
+      "ticketId": "CX-4WN",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 339,
+      "eventId": 15,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "email": "diya@chitkara.edu.in",
+      "ticketId": "CX-4WU",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 340,
+      "eventId": 15,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "email": "lakshay@chitkara.edu.in",
+      "ticketId": "CX-4X1",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 341,
+      "eventId": 15,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "email": "navya@chitkara.edu.in",
+      "ticketId": "CX-4X8",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 342,
+      "eventId": 15,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "email": "aditya@chitkara.edu.in",
+      "ticketId": "CX-4XF",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 343,
+      "eventId": 15,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "email": "palak@chitkara.edu.in",
+      "ticketId": "CX-4XM",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 344,
+      "eventId": 15,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "email": "manav@chitkara.edu.in",
+      "ticketId": "CX-4XT",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 345,
+      "eventId": 15,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "email": "tanvi@chitkara.edu.in",
+      "ticketId": "CX-4Y0",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 346,
+      "eventId": 15,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "email": "samar@chitkara.edu.in",
+      "ticketId": "CX-4Y7",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 347,
+      "eventId": 15,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "email": "zoya@chitkara.edu.in",
+      "ticketId": "CX-4YE",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 348,
+      "eventId": 15,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "email": "simran@chitkara.edu.in",
+      "ticketId": "CX-4YL",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 349,
+      "eventId": 15,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "email": "kabir@chitkara.edu.in",
+      "ticketId": "CX-4YS",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 350,
+      "eventId": 15,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "email": "meera@chitkara.edu.in",
+      "ticketId": "CX-4YZ",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 351,
+      "eventId": 15,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "email": "rohan@chitkara.edu.in",
+      "ticketId": "CX-4Z6",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 352,
+      "eventId": 15,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "email": "ishita@chitkara.edu.in",
+      "ticketId": "CX-4ZD",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 353,
+      "eventId": 15,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "email": "harleen@chitkara.edu.in",
+      "ticketId": "CX-4ZK",
+      "registeredAt": "2026-11-09T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 354,
+      "eventId": 1,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@chitkara.edu.in",
+      "ticketId": "CX-4ZR",
+      "registeredAt": "2026-12-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 355,
+      "eventId": 7,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@chitkara.edu.in",
+      "ticketId": "CX-4ZY",
+      "registeredAt": "2026-12-09T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "id": 356,
+      "eventId": 10,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@chitkara.edu.in",
+      "ticketId": "CX-505",
+      "registeredAt": "2026-12-05T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 357,
+      "eventId": 11,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@chitkara.edu.in",
+      "ticketId": "CX-50C",
+      "registeredAt": "2026-12-03T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 358,
+      "eventId": 12,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@chitkara.edu.in",
+      "ticketId": "CX-50J",
+      "registeredAt": "2026-11-30T04:47:16.983Z",
+      "attended": true
+    },
+    {
+      "id": 359,
+      "eventId": 13,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "email": "aarav@chitkara.edu.in",
+      "ticketId": "CX-50Q",
+      "registeredAt": "2026-11-24T04:47:16.983Z",
+      "attended": false
+    },
+    {
+      "eventId": 7,
+      "username": "payal3843",
+      "name": "payal",
+      "email": "payal3843.beai25@chitkara.edu.in",
+      "ticketId": "CX-MXOJB0D8",
+      "registeredAt": "2026-12-15T10:04:01.820Z",
+      "attended": false,
+      "id": 360
+    }
+  ],
+  "memberships": [
+    {
+      "id": 1,
+      "clubId": 4,
+      "username": "Aarav",
+      "joinedAt": "2026-11-04T04:47:16.983Z"
+    },
+    {
+      "id": 2,
+      "clubId": 9,
+      "username": "Aarav",
+      "joinedAt": "2026-11-09T04:47:16.983Z"
+    },
+    {
+      "id": 3,
+      "clubId": 8,
+      "username": "Aarav",
+      "joinedAt": "2026-11-24T04:47:16.983Z"
+    },
+    {
+      "id": 4,
+      "clubId": 1,
+      "username": "Simran",
+      "joinedAt": "2026-11-14T04:47:16.983Z"
+    },
+    {
+      "id": 5,
+      "clubId": 3,
+      "username": "Simran",
+      "joinedAt": "2026-12-04T04:47:16.983Z"
+    },
+    {
+      "id": 6,
+      "clubId": 4,
+      "username": "Kabir",
+      "joinedAt": "2026-11-13T04:47:16.983Z"
+    },
+    {
+      "id": 7,
+      "clubId": 8,
+      "username": "Kabir",
+      "joinedAt": "2026-12-03T04:47:16.983Z"
+    },
+    {
+      "id": 8,
+      "clubId": 7,
+      "username": "Meera",
+      "joinedAt": "2026-11-12T04:47:16.983Z"
+    },
+    {
+      "id": 9,
+      "clubId": 13,
+      "username": "Meera",
+      "joinedAt": "2026-12-02T04:47:16.983Z"
+    },
+    {
+      "id": 10,
+      "clubId": 10,
+      "username": "Rohan",
+      "joinedAt": "2026-11-11T04:47:16.983Z"
+    },
+    {
+      "id": 11,
+      "clubId": 4,
+      "username": "Rohan",
+      "joinedAt": "2026-12-01T04:47:16.983Z"
+    },
+    {
+      "id": 12,
+      "clubId": 13,
+      "username": "Ishita",
+      "joinedAt": "2026-11-10T04:47:16.983Z"
+    },
+    {
+      "id": 13,
+      "clubId": 9,
+      "username": "Ishita",
+      "joinedAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 14,
+      "clubId": 2,
+      "username": "Harleen",
+      "joinedAt": "2026-11-09T04:47:16.983Z"
+    },
+    {
+      "id": 15,
+      "clubId": 14,
+      "username": "Harleen",
+      "joinedAt": "2026-11-29T04:47:16.983Z"
+    },
+    {
+      "id": 16,
+      "clubId": 5,
+      "username": "Vansh",
+      "joinedAt": "2026-11-08T04:47:16.983Z"
+    },
+    {
+      "id": 17,
+      "clubId": 8,
+      "username": "Ananya",
+      "joinedAt": "2026-11-07T04:47:16.983Z"
+    },
+    {
+      "id": 18,
+      "clubId": 10,
+      "username": "Ananya",
+      "joinedAt": "2026-11-27T04:47:16.983Z"
+    },
+    {
+      "id": 19,
+      "clubId": 11,
+      "username": "Dev",
+      "joinedAt": "2026-11-06T04:47:16.983Z"
+    },
+    {
+      "id": 20,
+      "clubId": 1,
+      "username": "Dev",
+      "joinedAt": "2026-11-26T04:47:16.983Z"
+    },
+    {
+      "id": 21,
+      "clubId": 14,
+      "username": "Tanya",
+      "joinedAt": "2026-11-05T04:47:16.983Z"
+    },
+    {
+      "id": 22,
+      "clubId": 6,
+      "username": "Tanya",
+      "joinedAt": "2026-11-25T04:47:16.983Z"
+    },
+    {
+      "id": 23,
+      "clubId": 3,
+      "username": "Yash",
+      "joinedAt": "2026-11-04T04:47:16.983Z"
+    },
+    {
+      "id": 24,
+      "clubId": 11,
+      "username": "Yash",
+      "joinedAt": "2026-11-24T04:47:16.983Z"
+    },
+    {
+      "id": 25,
+      "clubId": 6,
+      "username": "Naman",
+      "joinedAt": "2026-11-03T04:47:16.983Z"
+    },
+    {
+      "id": 26,
+      "clubId": 2,
+      "username": "Naman",
+      "joinedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 27,
+      "clubId": 9,
+      "username": "Riya",
+      "joinedAt": "2026-11-02T04:47:16.983Z"
+    },
+    {
+      "id": 28,
+      "clubId": 7,
+      "username": "Riya",
+      "joinedAt": "2026-11-22T04:47:16.983Z"
+    },
+    {
+      "id": 29,
+      "clubId": 12,
+      "username": "Arjun",
+      "joinedAt": "2026-11-01T04:47:16.983Z"
+    },
+    {
+      "id": 30,
+      "clubId": 1,
+      "username": "Kritika",
+      "joinedAt": "2026-10-31T04:47:16.983Z"
+    },
+    {
+      "id": 31,
+      "clubId": 3,
+      "username": "Kritika",
+      "joinedAt": "2026-11-20T04:47:16.983Z"
+    },
+    {
+      "id": 32,
+      "clubId": 4,
+      "username": "Pranav",
+      "joinedAt": "2026-10-30T04:47:16.983Z"
+    },
+    {
+      "id": 33,
+      "clubId": 8,
+      "username": "Pranav",
+      "joinedAt": "2026-11-19T04:47:16.983Z"
+    },
+    {
+      "id": 34,
+      "clubId": 7,
+      "username": "Jasleen",
+      "joinedAt": "2026-10-29T04:47:16.983Z"
+    },
+    {
+      "id": 35,
+      "clubId": 13,
+      "username": "Jasleen",
+      "joinedAt": "2026-11-18T04:47:16.983Z"
+    },
+    {
+      "id": 36,
+      "clubId": 10,
+      "username": "Mohit",
+      "joinedAt": "2026-10-28T04:47:16.983Z"
+    },
+    {
+      "id": 37,
+      "clubId": 4,
+      "username": "Mohit",
+      "joinedAt": "2026-11-17T04:47:16.983Z"
+    },
+    {
+      "id": 38,
+      "clubId": 13,
+      "username": "Sneha",
+      "joinedAt": "2026-10-27T04:47:16.983Z"
+    },
+    {
+      "id": 39,
+      "clubId": 9,
+      "username": "Sneha",
+      "joinedAt": "2026-11-16T04:47:16.983Z"
+    },
+    {
+      "id": 40,
+      "clubId": 2,
+      "username": "Karan",
+      "joinedAt": "2026-10-26T04:47:16.983Z"
+    },
+    {
+      "id": 41,
+      "clubId": 14,
+      "username": "Karan",
+      "joinedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 42,
+      "clubId": 5,
+      "username": "Diya",
+      "joinedAt": "2026-10-25T04:47:16.983Z"
+    },
+    {
+      "id": 43,
+      "clubId": 8,
+      "username": "Lakshay",
+      "joinedAt": "2026-10-24T04:47:16.983Z"
+    },
+    {
+      "id": 44,
+      "clubId": 10,
+      "username": "Lakshay",
+      "joinedAt": "2026-11-13T04:47:16.983Z"
+    },
+    {
+      "id": 45,
+      "clubId": 11,
+      "username": "Navya",
+      "joinedAt": "2026-10-23T04:47:16.983Z"
+    },
+    {
+      "id": 46,
+      "clubId": 1,
+      "username": "Navya",
+      "joinedAt": "2026-11-12T04:47:16.983Z"
+    },
+    {
+      "id": 47,
+      "clubId": 14,
+      "username": "Aditya",
+      "joinedAt": "2026-10-22T04:47:16.983Z"
+    },
+    {
+      "id": 48,
+      "clubId": 6,
+      "username": "Aditya",
+      "joinedAt": "2026-11-11T04:47:16.983Z"
+    },
+    {
+      "id": 49,
+      "clubId": 3,
+      "username": "Palak",
+      "joinedAt": "2026-10-21T04:47:16.983Z"
+    },
+    {
+      "id": 50,
+      "clubId": 11,
+      "username": "Palak",
+      "joinedAt": "2026-11-10T04:47:16.983Z"
+    },
+    {
+      "id": 51,
+      "clubId": 6,
+      "username": "Manav",
+      "joinedAt": "2026-10-20T04:47:16.983Z"
+    },
+    {
+      "id": 52,
+      "clubId": 2,
+      "username": "Manav",
+      "joinedAt": "2026-11-09T04:47:16.983Z"
+    },
+    {
+      "id": 53,
+      "clubId": 9,
+      "username": "Tanvi",
+      "joinedAt": "2026-10-19T04:47:16.983Z"
+    },
+    {
+      "id": 54,
+      "clubId": 7,
+      "username": "Tanvi",
+      "joinedAt": "2026-11-08T04:47:16.983Z"
+    },
+    {
+      "id": 55,
+      "clubId": 12,
+      "username": "Samar",
+      "joinedAt": "2026-10-18T04:47:16.983Z"
+    },
+    {
+      "id": 56,
+      "clubId": 1,
+      "username": "Zoya",
+      "joinedAt": "2026-10-17T04:47:16.983Z"
+    },
+    {
+      "id": 57,
+      "clubId": 3,
+      "username": "Zoya",
+      "joinedAt": "2026-11-06T04:47:16.983Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": 1,
+      "eventId": 10,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "rating": 5,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 2,
+      "eventId": 10,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "rating": 4,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 3,
+      "eventId": 10,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "rating": 3,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 4,
+      "eventId": 10,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "rating": 5,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 5,
+      "eventId": 10,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "rating": 3,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 6,
+      "eventId": 10,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "rating": 5,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 7,
+      "eventId": 10,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "rating": 4,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 8,
+      "eventId": 10,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "rating": 3,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 9,
+      "eventId": 10,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "rating": 4,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 10,
+      "eventId": 10,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "rating": 3,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 11,
+      "eventId": 10,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "rating": 5,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 12,
+      "eventId": 10,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "rating": 4,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 13,
+      "eventId": 11,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "rating": 5,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 14,
+      "eventId": 11,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "rating": 4,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 15,
+      "eventId": 11,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "rating": 3,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 16,
+      "eventId": 11,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "rating": 5,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 17,
+      "eventId": 11,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "rating": 3,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 18,
+      "eventId": 11,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "rating": 5,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 19,
+      "eventId": 11,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "rating": 4,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 20,
+      "eventId": 11,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "rating": 3,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 21,
+      "eventId": 11,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "rating": 4,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 22,
+      "eventId": 12,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "rating": 5,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 23,
+      "eventId": 12,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "rating": 4,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 24,
+      "eventId": 12,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "rating": 3,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 25,
+      "eventId": 12,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "rating": 5,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 26,
+      "eventId": 12,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "rating": 3,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 27,
+      "eventId": 12,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "rating": 5,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 28,
+      "eventId": 12,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "rating": 4,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 29,
+      "eventId": 13,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "rating": 5,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 30,
+      "eventId": 13,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "rating": 4,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 31,
+      "eventId": 13,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "rating": 3,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 32,
+      "eventId": 13,
+      "username": "Harleen",
+      "name": "Harleen Gill",
+      "rating": 5,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 33,
+      "eventId": 13,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "rating": 3,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 34,
+      "eventId": 13,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "rating": 5,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 35,
+      "eventId": 13,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "rating": 4,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 36,
+      "eventId": 13,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "rating": 3,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 37,
+      "eventId": 13,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "rating": 4,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 38,
+      "eventId": 13,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "rating": 3,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 39,
+      "eventId": 13,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "rating": 5,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 40,
+      "eventId": 14,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "rating": 5,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 41,
+      "eventId": 14,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "rating": 4,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 42,
+      "eventId": 14,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "rating": 3,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 43,
+      "eventId": 14,
+      "username": "Riya",
+      "name": "Riya Chopra",
+      "rating": 5,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 44,
+      "eventId": 14,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "rating": 3,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 45,
+      "eventId": 14,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "rating": 5,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 46,
+      "eventId": 14,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "rating": 4,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 47,
+      "eventId": 14,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "rating": 3,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 48,
+      "eventId": 14,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "rating": 4,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 49,
+      "eventId": 14,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "rating": 3,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 50,
+      "eventId": 14,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "rating": 5,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 51,
+      "eventId": 14,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "rating": 4,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 52,
+      "eventId": 15,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "rating": 5,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 53,
+      "eventId": 15,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "rating": 4,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 54,
+      "eventId": 15,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "rating": 3,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 55,
+      "eventId": 15,
+      "username": "Karan",
+      "name": "Karan Anand",
+      "rating": 5,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 56,
+      "eventId": 15,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "rating": 3,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 57,
+      "eventId": 15,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "rating": 5,
+      "comment": "Would love to see more events like this every month.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 58,
+      "eventId": 15,
+      "username": "Samar",
+      "name": "Samar Walia",
+      "rating": 4,
+      "comment": "Good event but the sound system could have been better.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 59,
+      "eventId": 15,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "rating": 3,
+      "comment": "Timing was perfect and the volunteers were very helpful.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 60,
+      "eventId": 15,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "rating": 4,
+      "comment": "Great experience, I met so many new people from other branches.",
+      "createdAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 61,
+      "eventId": 10,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "rating": 5,
+      "comment": "Best event of the semester. The judges were amazing!",
+      "createdAt": "2026-12-11T04:47:16.983Z"
+    },
+    {
+      "id": 62,
+      "eventId": 12,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "rating": 4,
+      "comment": "Learned a lot about framing. Please do a night photography walk next.",
+      "createdAt": "2026-12-06T04:47:16.983Z"
+    }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "eventId": 10,
+      "username": "Dev",
+      "name": "Dev Bansal",
+      "certificateId": "CERT-10-100",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 2,
+      "eventId": 10,
+      "username": "Naman",
+      "name": "Naman Joshi",
+      "certificateId": "CERT-10-101",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 3,
+      "eventId": 10,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "certificateId": "CERT-10-102",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 4,
+      "eventId": 10,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "certificateId": "CERT-10-103",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 5,
+      "eventId": 10,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "certificateId": "CERT-10-104",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 6,
+      "eventId": 10,
+      "username": "Tanvi",
+      "name": "Tanvi Bhatia",
+      "certificateId": "CERT-10-105",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 7,
+      "eventId": 10,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "certificateId": "CERT-10-106",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 8,
+      "eventId": 10,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "certificateId": "CERT-10-107",
+      "issuedAt": "2026-12-11T04:47:16.982Z"
+    },
+    {
+      "id": 9,
+      "eventId": 11,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "certificateId": "CERT-11-108",
+      "issuedAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 10,
+      "eventId": 11,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "certificateId": "CERT-11-109",
+      "issuedAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 11,
+      "eventId": 11,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "certificateId": "CERT-11-110",
+      "issuedAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 12,
+      "eventId": 11,
+      "username": "Palak",
+      "name": "Palak Jain",
+      "certificateId": "CERT-11-111",
+      "issuedAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 13,
+      "eventId": 11,
+      "username": "Kabir",
+      "name": "Kabir Sethi",
+      "certificateId": "CERT-11-112",
+      "issuedAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 14,
+      "eventId": 11,
+      "username": "Ishita",
+      "name": "Ishita Gupta",
+      "certificateId": "CERT-11-113",
+      "issuedAt": "2026-12-09T04:47:16.982Z"
+    },
+    {
+      "id": 15,
+      "eventId": 12,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "certificateId": "CERT-12-114",
+      "issuedAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 16,
+      "eventId": 12,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "certificateId": "CERT-12-115",
+      "issuedAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 17,
+      "eventId": 12,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "certificateId": "CERT-12-116",
+      "issuedAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 18,
+      "eventId": 12,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "certificateId": "CERT-12-117",
+      "issuedAt": "2026-12-06T04:47:16.982Z"
+    },
+    {
+      "id": 19,
+      "eventId": 13,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "certificateId": "CERT-13-118",
+      "issuedAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 20,
+      "eventId": 13,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "certificateId": "CERT-13-119",
+      "issuedAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 21,
+      "eventId": 13,
+      "username": "Vansh",
+      "name": "Vansh Malhotra",
+      "certificateId": "CERT-13-120",
+      "issuedAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 22,
+      "eventId": 13,
+      "username": "Tanya",
+      "name": "Tanya Arora",
+      "certificateId": "CERT-13-121",
+      "issuedAt": "2026-11-30T04:47:16.982Z"
+    },
+    {
+      "id": 23,
+      "eventId": 13,
+      "username": "Pranav",
+      "name": "Pranav Sinha",
+      "certificateId": "CERT-13-122",
+      "issuedAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 24,
+      "eventId": 13,
+      "username": "Sneha",
+      "name": "Sneha Rawat",
+      "certificateId": "CERT-13-123",
+      "issuedAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 25,
+      "eventId": 13,
+      "username": "Lakshay",
+      "name": "Lakshay Garg",
+      "certificateId": "CERT-13-124",
+      "issuedAt": "2026-11-30T04:47:16.983Z"
+    },
+    {
+      "id": 26,
+      "eventId": 14,
+      "username": "Ananya",
+      "name": "Ananya Sharma",
+      "certificateId": "CERT-14-125",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 27,
+      "eventId": 14,
+      "username": "Yash",
+      "name": "Yash Kapoor",
+      "certificateId": "CERT-14-126",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 28,
+      "eventId": 14,
+      "username": "Arjun",
+      "name": "Arjun Bedi",
+      "certificateId": "CERT-14-127",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 29,
+      "eventId": 14,
+      "username": "Jasleen",
+      "name": "Jasleen Dhillon",
+      "certificateId": "CERT-14-128",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 30,
+      "eventId": 14,
+      "username": "Navya",
+      "name": "Navya Saini",
+      "certificateId": "CERT-14-129",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 31,
+      "eventId": 14,
+      "username": "Manav",
+      "name": "Manav Grover",
+      "certificateId": "CERT-14-130",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 32,
+      "eventId": 14,
+      "username": "Zoya",
+      "name": "Zoya Khan",
+      "certificateId": "CERT-14-131",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 33,
+      "eventId": 14,
+      "username": "Meera",
+      "name": "Meera Nair",
+      "certificateId": "CERT-14-132",
+      "issuedAt": "2026-11-23T04:47:16.983Z"
+    },
+    {
+      "id": 34,
+      "eventId": 15,
+      "username": "Kritika",
+      "name": "Kritika Sood",
+      "certificateId": "CERT-15-133",
+      "issuedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 35,
+      "eventId": 15,
+      "username": "Mohit",
+      "name": "Mohit Tiwari",
+      "certificateId": "CERT-15-134",
+      "issuedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 36,
+      "eventId": 15,
+      "username": "Diya",
+      "name": "Diya Khanna",
+      "certificateId": "CERT-15-135",
+      "issuedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 37,
+      "eventId": 15,
+      "username": "Aditya",
+      "name": "Aditya Pillai",
+      "certificateId": "CERT-15-136",
+      "issuedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 38,
+      "eventId": 15,
+      "username": "Simran",
+      "name": "Simran Kaur",
+      "certificateId": "CERT-15-137",
+      "issuedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 39,
+      "eventId": 15,
+      "username": "Rohan",
+      "name": "Rohan Verma",
+      "certificateId": "CERT-15-138",
+      "issuedAt": "2026-11-15T04:47:16.983Z"
+    },
+    {
+      "id": 40,
+      "eventId": 10,
+      "username": "Aarav",
+      "name": "Aarav Mehta",
+      "certificateId": "CERT-10-139",
+      "issuedAt": "2026-12-11T04:47:16.983Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1,
+      "clubId": 4,
+      "title": "Practice session moved",
+      "message": "This week's practice is on Thursday 5 PM in the Music Room. Please bring your own instruments.",
+      "author": "dhwani",
+      "createdAt": "2026-12-13T04:47:16.983Z"
+    },
+    {
+      "id": 2,
+      "clubId": 4,
+      "title": "Open Mic sign-ups are open",
+      "message": "Sign up for the Open Mic Evening now. Only 3 slots are left for solo performers.",
+      "author": "dhwani",
+      "createdAt": "2026-12-11T04:47:16.983Z"
+    },
+    {
+      "id": 3,
+      "clubId": 9,
+      "title": "DJ Night entry rules",
+      "message": "Carry your college ID card and your CampusX ticket QR. Entry closes at 7:30 PM sharp.",
+      "author": "custody",
+      "createdAt": "2026-12-13T04:47:16.983Z"
+    },
+    {
+      "id": 4,
+      "clubId": 1,
+      "title": "Dhol practice",
+      "message": "Dhol practice every Tuesday and Friday at the sports ground.",
+      "author": "bhangra",
+      "createdAt": "2026-12-09T04:47:16.983Z"
+    },
+    {
+      "id": 5,
+      "clubId": 8,
+      "title": "Photo exhibition coming soon",
+      "message": "Send your best 3 photos to the club head before the end of this week.",
+      "author": "tasveer",
+      "createdAt": "2026-12-10T04:47:16.983Z"
+    }
+  ],
+  "reminders": [
+    {
+      "id": 1,
+      "eventId": 8,
+      "username": "Aarav"
+    }
+  ]
+}
